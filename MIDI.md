@@ -20,3 +20,7 @@
   * Check the `Device is online` box in the dialog that appears.
   * Go back to Hairless MIDI<->Serial and there should be a new `IAC Bus` option in the dropdown. The other MIDI program should also see the IAC bus option.
 3. Open `GarageBand`and have fun! :)
+
+### SoundFonts
+* https://sites.google.com/site/soundfonts4u/
+* http://www.synthfont.com/links_to_soundfonts.html
