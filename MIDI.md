@@ -24,3 +24,9 @@
 ### SoundFonts
 * https://sites.google.com/site/soundfonts4u/
 * http://www.synthfont.com/links_to_soundfonts.html
+
+### fluidsynth
+
+```
+fluidsynth -i SGMv2.01-JN-SMPv1.1.sf2 Frank_Sinatra_-_More.mid 
+```
