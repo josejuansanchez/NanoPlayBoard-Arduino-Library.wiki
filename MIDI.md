@@ -5,7 +5,8 @@
 * [HIDUINO](http://www.dimitridiakopoulos.com/hiduino.html)
 * https://github.com/ddiakopoulos/hiduino
 * [MIDI for the Arduino](https://www.youtube.com/playlist?list=PL4_gPbvyebyH2xfPXePHtx8gK5zPBrVkg). YouTube.
-* [Arduino MIDI Library](https://github.com/FortySevenEffects/arduino_midi_library)
+* [Arduino MIDI Library](https://github.com/FortySevenEffects/arduino_midi_library).
+* [MIDI playback on Mac OS X](https://github.com/wbsoft/frescobaldi/wiki/MIDI-playback-on-Mac-OS-X).
 
 ### Android
 * https://github.com/googlesamples/android-MidiSynth
