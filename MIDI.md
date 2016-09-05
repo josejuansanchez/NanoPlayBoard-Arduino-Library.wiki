@@ -7,6 +7,7 @@
 * [MIDI for the Arduino](https://www.youtube.com/playlist?list=PL4_gPbvyebyH2xfPXePHtx8gK5zPBrVkg). YouTube.
 * [Arduino MIDI Library](https://github.com/FortySevenEffects/arduino_midi_library).
 * [MIDI playback on Mac OS X](https://github.com/wbsoft/frescobaldi/wiki/MIDI-playback-on-Mac-OS-X).
+* [MIDI Note Numbers for Different Octaves](http://www.electronics.dit.ie/staff/tscarff/Music_technology/midi/midi_note_numbers_for_octaves.htm).
 
 ### Android
 * https://github.com/googlesamples/android-MidiSynth
