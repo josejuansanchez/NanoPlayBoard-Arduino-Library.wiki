@@ -30,3 +30,5 @@
 ```
 fluidsynth -i SGMv2.01-JN-SMPv1.1.sf2 Frank_Sinatra_-_More.mid 
 ```
+
+* [Building a MIDI Synth With a Raspberry Pi](http://andrewdotni.ch/blog/2015/02/28/midi-synth-with-raspberry-p/).
