@@ -1,0 +1,3 @@
+### Arduino IDE
+* https://github.com/arduino/Arduino/wiki/Arduino-IDE-1.5:-Library-specification
+* https://github.com/arduino/Arduino/wiki/Library-Manager-FAQ
