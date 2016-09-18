@@ -1,0 +1,1 @@
+* [DHTxx Sensors](https://learn.adafruit.com/dht/overview). Basic temperature & humidity sensors. Adafruit.
