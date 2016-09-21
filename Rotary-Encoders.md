@@ -5,3 +5,4 @@
 * [Reading Rotary Encoders](http://playground.arduino.cc/Main/RotaryEncoders). Arduino.
 * [Rotary Encoder](https://en.wikipedia.org/wiki/Rotary_encoder). Wikipedia.
 * [Rotary Encoder + Arduino](http://bildr.org/2012/08/rotary-encoder-arduino/).
+* [Rotary Encoders. Understanding for Practical Implementation](https://www.solo-labs.com/rotary-encoders-understanding-practical-implementation/).
