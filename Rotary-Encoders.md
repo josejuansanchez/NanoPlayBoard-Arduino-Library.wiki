@@ -1,6 +1,6 @@
 ![](http://playground.arduino.cc/uploads/Main/RotaryEncoderWaveform.gif)
 <img src="http://2.bp.blogspot.com/-1YG_sgQxYSY/UHUNxN5vtsI/AAAAAAAAAos/ckls-2_7V1Y/s1600/ROTARY-WAVE.png" width="350">
 
-* [Reading Rotary Encoders](http://playground.arduino.cc/Main/RotaryEncoders).
+* [Reading Rotary Encoders](http://playground.arduino.cc/Main/RotaryEncoders). Arduino.
 * [Rotary Encoder](https://en.wikipedia.org/wiki/Rotary_encoder). Wikipedia.
 * [Rotary Encoder + Arduino](http://bildr.org/2012/08/rotary-encoder-arduino/).
