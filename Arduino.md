@@ -18,3 +18,6 @@
 
 ### Arduino Event-Driven Development
 * [Event-Driven libraries for Arduino](http://blog.ardublock.com/2013/10/29/evaluating-of-event-driven-libraries-on-arduino/)
+
+#### Initializer Lists
+* [Classes within Classes - Initialiser Lists](http://arduinoetcetera.blogspot.com.es/2011/01/classes-within-classes-initialiser.html).
