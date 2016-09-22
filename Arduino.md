@@ -15,3 +15,6 @@
 * https://learn.sparkfun.com/tutorials/alternative-arduino-interfaces
 * [Visualino](http://www.visualino.net). Visual programming environment for Arduino.
 * https://create.arduino.cc
+
+### Arduino Event-Driven Development
+* [Event-Driven libraries for Arduino](http://blog.ardublock.com/2013/10/29/evaluating-of-event-driven-libraries-on-arduino/)
