@@ -1,4 +1,4 @@
-### Commands IDs
+### IDs
 ```
 ID_POTENTIOMETER_READ       10
 ID_POTENTIOMETER_SCALE_TO   11
