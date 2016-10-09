@@ -1,3 +1,5 @@
+* https://llk.github.io/arduino-101/index.html
+* http://khanning.github.io/scratch-arduino-extension/
 * http://scratchx.org
 * https://github.com/arduino/EducationShield
 * [Drawdio](http://web.media.mit.edu/~silver/drawdio/)
